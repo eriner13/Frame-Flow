@@ -39,6 +39,55 @@ The same synthetic test clip before and after a real Frame Flow render on Colab'
 
 Default: **60 FPS · 30 Mbps · original dimensions.** Select a target rate higher than the source. The free Colab tier may offer a T4 depending on availability and usage limits; no GPU is guaranteed. No paid subscription is required by Frame Flow itself.
 
+<details>
+<summary><strong>Step-by-step guide with screenshots (click to expand)</strong></summary>
+
+The screenshots below come from a completed Frame Flow test in Google Colab. The mint outlines and numbered markers highlight the controls. The interface may look slightly different on your account.
+
+### A. Select the GPU
+
+From Colab's menu, choose **Runtime → Change runtime type**.
+
+<p align="center"><img src="assets/guide/01-runtime.png" width="560" alt="Colab change runtime type dialog with T4 GPU and Save highlighted"></p>
+
+1. Select **T4 GPU** under Hardware accelerator, if available.
+2. Click **Save**. You don't need to upgrade to a paid plan to run Frame Flow on an available free T4.
+
+### B. Run setup
+
+<p align="center"><img src="assets/guide/02-setup.png" width="832" alt="Step 1 setup run button and successful model and GPU verification card"></p>
+
+1. Click the play button beside **Step 1 · Set up Frame Flow**.
+2. Wait until the card says **Ready to choose a video** and confirms the GPU test passed.
+
+### C. Choose a video
+
+<p align="center"><img src="assets/guide/03-upload.png" width="100%" alt="Step 2 source Upload selection, run cell button, and Choose files button after a successful upload"></p>
+
+1. Select **Upload**; leave the Drive path blank and source color on **Auto**. For large files, you can optionally select Google Drive and supply the full video path.
+2. Run **Step 2**.
+3. Click **Choose files** when it appears, select your video and wait for the metadata card to show 100%. The button is disabled after the upload succeeds, as shown here.
+
+### D. Choose frame rate and render
+
+<p align="center"><img src="assets/guide/04-process.png" width="100%" alt="Step 3 target fps, bitrate, optional Preview first checkbox, and run button"></p>
+
+1. Select a target frame rate higher than the source (60 FPS in this example).
+2. Set bitrate; 30 Mbps is the default.
+3. Optionally enable **Preview first** to watch a short side-by-side comparison before the full render. This is off by default. Leave **save_to_drive** unchecked for direct download.
+4. Run **Step 3**. If you chose Preview first, click **Process full video** below the comparison when satisfied.
+
+### E. Download and disconnect
+
+<p align="center"><img src="assets/guide/05-download.png" width="100%" alt="Completed Video ready card at 100 percent and Step 4 download run button highlighted"></p>
+
+1. Wait until the card says **Video ready** at 100%.
+2. Run **Step 4** to download. Verify you have the saved output. If saving to Drive succeeded, it is in **My Drive → Frame Flow outputs**.
+
+When you're finished, select **Runtime → Disconnect and delete runtime** to free the GPU. Disconnect only after saving or downloading the result.
+
+</details>
+
 ## A clean render dashboard
 
 <p align="center">
