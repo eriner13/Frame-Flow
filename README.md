@@ -4,10 +4,10 @@
 
 <p align="center">
   <a href="https://colab.research.google.com/github/eriner13/Frame-Flow/blob/main/Frame%20Flow.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab"></a>
-  <a href="https://github.com/eriner13/Frame-Flow/tree/v1.0.0-beta"><img src="https://img.shields.io/badge/version-1.0.0--beta-44474b?style=flat-square" alt="Version 1.0.0 beta"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-44474b?style=flat-square" alt="MIT License"></a>
-  <a href="https://github.com/hzwer/Practical-RIFE"><img src="https://img.shields.io/badge/engine-RIFE%204.25-5b876a?style=flat-square" alt="RIFE 4.25"></a>
-  <a href="COMPATIBILITY.md"><img src="https://img.shields.io/badge/tested-14%2F14%20formats-5b876a?style=flat-square" alt="14 tested formats"></a>
+  <a href="https://github.com/eriner13/Frame-Flow/tree/v1.0.0-beta"><img src="assets/badges/version.svg" alt="Version 1.0.0 beta"></a>
+  <a href="LICENSE"><img src="assets/badges/license.svg" alt="MIT License"></a>
+  <a href="https://github.com/hzwer/Practical-RIFE"><img src="assets/badges/engine.svg" alt="RIFE 4.25"></a>
+  <a href="COMPATIBILITY.md"><img src="assets/badges/tested.svg" alt="14 tested formats"></a>
 </p>
 
 <p align="center">
