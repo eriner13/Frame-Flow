@@ -12,7 +12,7 @@
 
 <p align="center">
 Frame interpolation in Google Colab, built for video editors. No local GPU setup required.<br>
-<a href="#quick-start">Quick start</a> · <a href="#see-the-difference">Demo</a> · <a href="#compatibility">Compatibility</a> · <a href="#privacy-and-credits">Credits</a>
+<a href="#quick-start">Quick start</a> · <a href="#see-the-difference">Demo</a> · <a href="#compatibility">Compatibility</a> · <a href="#contributing">Contribute</a> · <a href="#privacy-and-credits">Credits</a>
 </p>
 
 ## See the difference
@@ -110,6 +110,12 @@ Real Google Drive authorization and failure recovery have not been tested end-to
 - Variable-frame-rate input is normalized. Interpolation is approximate, and difficult motion may produce artifacts. Output is re-encoded and is not lossless.
 - Subtitle styling or fonts may change. Colab runtime limits can interrupt long renders; local temporary files are lost on reset.
 - Keep the source and download results before disconnecting. For large files, use optional Drive if you have capacity and are comfortable granting its access.
+
+## Contributing
+
+Help improve Frame Flow through bug reports, reproducible compatibility tests, documentation, and focused fixes. AI-assisted contributions are welcome with transparent disclosure.
+
+[Contribution guidelines](CONTRIBUTING.md) · [Testing guide](docs/TESTING.md) · [Open issues](https://github.com/eriner13/Frame-Flow/issues)
 
 ## Privacy and credits
 
