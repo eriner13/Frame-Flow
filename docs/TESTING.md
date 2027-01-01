@@ -39,6 +39,25 @@ Step 3 launches the interpolation engine in a subprocess. On a reported out-of-m
 
 For a CPU-only or simulated test, use a separate local notebook copy and substitute a controlled mock for the processing subprocess. Report the simulated exit statuses and observed scale/retry behavior; do not commit the mock as a production bypass. For real-runtime evidence, record a CUDA memory error if it occurs during a reasonable supported clip render, the attempted scales, whether recovery succeeded, and whether Step 4 downloaded only a verified result. Do not deliberately exhaust an entire runtime or use paid resources to force this case. A run that never encounters OOM is useful compatibility evidence, not a successful real OOM recovery test.
 
+## Offline CPU check of the retry flow
+
+On Linux, create the 10-second 1080p synthetic clip above. From the repository
+root, run the following in a disposable environment with Python 3.11, FFmpeg
+and ffprobe. Run only against a trusted checkout. The script executes code
+from the notebook and checks its revision before doing so.
+
+```sh
+python tests/cpu_retry.py frameflow-test-1080p.mp4
+```
+
+The script substitutes a CPU worker for model inference. It exercises the
+notebook's actual retry loop, cleanup, verification and download guard.
+It checks repeated memory errors, a border retry, a wrong frame rate and
+manual Retry after exhaustion. Each success must decode with 600 video
+frames at 60 fps and the audio intact. The harness uses temporary outputs
+and simulated UI and download calls. It does not test CUDA allocation,
+interpolation quality, Colab or Drive. Keep the real GPU check above.
+
 ## Before submitting changes
 
 For a local notebook JSON check, run:
